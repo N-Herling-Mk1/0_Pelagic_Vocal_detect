@@ -1,0 +1,63 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+.Python
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models / weights
+*.onnx
+*.pt
+*.pth
+*.tflite
+*.bin
+*.gguf
+*.safetensors
+*.ckpt
+models/
+checkpoints/
+
+# Audio samples
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets / env
+.env
+.env.*
+*.key
+*.pem
+
+# Logs / temp
+*.log
+*.tmp
+tmp/
+temp/
+
+Pelagic-Vocal-mk1/piper_models/
